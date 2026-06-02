@@ -1,14 +1,262 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
-<html>
+<!DOCTYPE html>
+<html lang="ja">
 <head>
-  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
-  <meta http-equiv="Content-Style-Type" content="text/css">
-  <title></title>
-  <meta name="Generator" content="Cocoa HTML Writer">
-  <meta name="CocoaVersion" content="2685.3">
-  <style type="text/css">
-  </style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>holoIGNITE – ホロライブ楽曲オンリーDJイベント</title>
+  <meta name="description" content="最高の楽曲を、情熱的なプレイで。holoIGNITEはホロライブ楽曲オンリーDJイベントです。繋がる、混ざる、発火する。全てのホロリスに捧ぐ、テクニカルで最高に楽しい一日を！" />
+  <!-- OGP -->
+  <meta property="og:title" content="holoIGNITE – ホロライブ楽曲オンリーDJイベント" />
+  <meta property="og:description" content="最高の楽曲を、情熱的なプレイで。繋がる、混ざる、発火する。全てのホロリスに捧ぐ一日！" />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="images/logo.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="holoIGNITE – ホロライブ楽曲オンリーDJイベント" />
+  <meta name="twitter:description" content="最高の楽曲を、情熱的なプレイで。全てのホロリスに捧ぐ一日！" />
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&family=Orbitron:wght@400;500;700;900&family=Noto+Sans+JP:wght@300;400;500;700&display=swap" rel="stylesheet" />
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css" />
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
+
+  <!-- Canvas Background -->
+  <canvas id="bgCanvas"></canvas>
+
+  <!-- Navigation -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">
+        <img src="images/logo.png" alt="holoIGNITE" class="nav-logo-img" />
+      </a>
+      <button class="nav-hamburger" id="navHamburger" aria-label="メニュー">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">概要</a></li>
+        <li><a href="#dj-profile">DJ</a></li>
+        <li><a href="#event-info">開催情報</a></li>
+        <li><a href="#entry" class="nav-cta">参加表明</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main>
+    <!-- ======= HERO ======= -->
+    <section id="hero">
+      <div class="hero-content">
+        <div class="hero-logo-wrap">
+          <img src="images/logo.png" alt="holoIGNITE" class="hero-logo" />
+          <div class="hero-logo-glow"></div>
+        </div>
+        <p class="hero-catch">ホロライブ楽曲でつながる、<br class="sp-only"/>ファンのためのDJイベント</p>
+        <div class="hero-btns">
+          <a href="https://twvt.me/holoignite_vol_01" target="_blank" rel="noopener" class="btn btn-primary btn-hero">
+            <span class="btn-icon"><i class="fas fa-fire"></i></span>
+            参加表明はこちら
+            <span class="btn-arrow"><i class="fas fa-chevron-right"></i></span>
+          </a>
+        </div>
+        <div class="hero-scroll-hint">
+          <span>SCROLL</span>
+          <div class="scroll-line"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======= ABOUT ======= -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-tag">ABOUT</div>
+          <h2 class="section-title">イベント概要</h2>
+          <div class="section-line"></div>
+        </div>
+
+        <!-- メインコンセプト見出し -->
+        <div class="about-concept">
+          <p class="concept-sub">IGNITE <span class="concept-arrow">▷</span> <span class="concept-meaning">（感情などを）燃え上がらせる</span></p>
+          <h3 class="concept-main">「最高の楽曲を、<br class="sp-only"/>情熱的なプレイで」</h3>
+          <div class="concept-tagline">
+            <span class="concept-arrow">▷</span>繋がる、混ざる、発火する。<br/>
+            それが <strong>holo <span class="concept-arrow">▷</span> IGNITE</strong>
+          </div>
+        </div>
+
+        <!-- 説明カード -->
+        <div class="about-body-card glass-card">
+          <div class="about-body-inner">
+            <div class="about-col-text">
+              <p class="about-body-text">
+                様々な個性派DJたちが、<br/>
+                それぞれのスタイルでフロアを盛り上げる。
+              </p>
+              <ul class="about-points">
+                <li><span class="pt-arrow">▷</span> 匠な技にニヤリとするもよし</li>
+                <li><span class="pt-arrow">▷</span> 好きな曲で全力で踊るもよし</li>
+              </ul>
+              <p class="about-body-footer">
+                全てのホロリスに捧ぐ、<br/>
+                テクニカルで最高に楽しい一日を！<br/>
+                この熱狂（IGNITE）をぜひ現場で体感しよう！
+              </p>
+            </div>
+          </div>
+          <div class="about-tags">
+            <span class="tag"># ホロライブ</span>
+            <span class="tag"># DJイベント</span>
+            <span class="tag"># ファンイベント</span>
+            <span class="tag"># 楽曲オンリー</span>
+            <span class="tag"># テクニカルDJ</span>
+            <span class="tag"># ホロリス</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======= DJ PROFILE ======= -->
+    <section id="dj-profile" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-tag">LINEUP</div>
+          <h2 class="section-title">DJ PROFILE</h2>
+          <p class="section-sub">holoIGNITEを彩る個性派DJたち</p>
+          <div class="section-line"></div>
+        </div>
+        <div class="dj-grid" id="djProfileGrid">
+          <!-- JS で描画 -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ======= EVENT INFO ======= -->
+    <section id="event-info" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-tag">INFO</div>
+          <h2 class="section-title">開催情報</h2>
+          <div class="section-line"></div>
+        </div>
+        <div class="info-grid" id="eventInfoGrid">
+          <!-- JS で描画 -->
+        </div>
+        <div class="info-cta">
+          <a href="https://twvt.me/holoignite_vol_01" target="_blank" rel="noopener" class="btn btn-primary">
+            <span class="btn-icon"><i class="fas fa-fire"></i></span>
+            参加表明はこちら
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======= CREW ======= -->
+    <section id="crew" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-tag">CREW</div>
+          <h2 class="section-title">Crew</h2>
+          <div class="section-line"></div>
+        </div>
+        <p class="crew-desc">holoIGNITEを作り上げるDJ・VJクルーです。<br />ホロライブ楽曲への愛を胸に、最高の空間を届けます。</p>
+
+        <!-- Guest DJ -->
+        <div id="guestSection" class="crew-section" style="display:none">
+          <div class="crew-section-header">
+            <span class="crew-badge badge-guest">GUEST DJ</span>
+          </div>
+          <div class="crew-grid" id="guestGrid"></div>
+        </div>
+        <!-- DJ -->
+        <div class="crew-section">
+          <div class="crew-section-header">
+            <span class="crew-badge badge-dj">DJ</span>
+          </div>
+          <div class="crew-grid" id="djGrid"></div>
+        </div>
+        <!-- VJ -->
+        <div id="vjSection" class="crew-section" style="display:none">
+          <div class="crew-section-header">
+            <span class="crew-badge badge-vj">VJ</span>
+          </div>
+          <div class="crew-grid" id="vjGrid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======= CTA ======= -->
+    <section id="entry" class="section cta-section">
+      <div class="cta-bg-overlay"></div>
+      <div class="container cta-inner">
+        <div class="section-header">
+          <div class="section-tag">JOIN US</div>
+          <h2 class="cta-title">この熱狂を<br/>現場で体感しよう！</h2>
+          <div class="section-line"></div>
+        </div>
+        <p class="cta-desc">
+          ホロライブ楽曲を愛するDJたちと、<br/>
+          最高の一日を楽しもう。
+        </p>
+        <div class="cta-btns">
+          <a href="https://twvt.me/holoignite_vol_01" target="_blank" rel="noopener" class="btn btn-cta-main">
+            <span class="btn-icon"><i class="fas fa-fire"></i></span>
+            参加表明はこちら
+            <span class="btn-arrow"><i class="fas fa-chevron-right"></i></span>
+          </a>
+          <a href="https://twvt.me/holoignite_vol_01" target="_blank" rel="noopener" class="btn btn-cta-sub">
+            <span class="btn-icon"><i class="fas fa-external-link-alt"></i></span>
+            Twiplaで参加表明する
+          </a>
+        </div>
+        <p class="cta-note">※ 外部サービス（Twipla）に遷移します</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======= FOOTER ======= -->
+  <footer id="footer">
+    <div class="footer-inner">
+      <div class="footer-logo">
+        <img src="images/logo.png" alt="holoIGNITE" class="footer-logo-img" />
+      </div>
+      <div class="footer-sns" id="footerSns"></div>
+      <p class="footer-fanmade">
+        This is a <strong>fan-made</strong> event. Not affiliated with Cover Corp. or hololive production.<br />
+        holoIGNITEはホロライブファンによる非公式イベントです。
+      </p>
+      <p class="footer-copy">© 2025 holoIGNITE. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- ======= DJ MODAL ======= -->
+  <div id="djModal" class="modal" aria-modal="true" role="dialog" aria-hidden="true">
+    <div class="modal-overlay" id="djModalOverlay"></div>
+    <div class="modal-panel glass-card">
+      <button class="modal-close" id="djModalClose" aria-label="閉じる">
+        <i class="fas fa-times"></i>
+      </button>
+      <div class="modal-body" id="djModalBody"></div>
+    </div>
+  </div>
+
+  <!-- ======= IMAGE MODAL ======= -->
+  <div id="imgModal" class="modal img-modal" aria-modal="true" role="dialog" aria-hidden="true">
+    <div class="modal-overlay" id="imgModalOverlay"></div>
+    <div class="img-modal-panel">
+      <button class="modal-close img-modal-close" id="imgModalClose" aria-label="閉じる">
+        <i class="fas fa-times"></i>
+      </button>
+      <img id="imgModalPhoto" src="" alt="" class="img-modal-photo" />
+      <p id="imgModalName" class="img-modal-name"></p>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="js/data.js"></script>
+  <script src="js/bg.js"></script>
+  <script src="js/main.js"></script>
 </body>
 </html>
